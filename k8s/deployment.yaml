@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: health-risk-profiler
+  labels:
+    app: health-risk-profiler
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: health-risk-profiler
+  template:
+    metadata:
+      labels:
+        app: health-risk-profiler
+    spec:
+      containers:
+      - name: health-risk-profiler
+        image: health-risk-profiler:latest
+        ports:
+        - containerPort: 3000
+        resources:
+          requests:
+            memory: "128Mi"
+            cpu: "250m"
+          limits:
+            memory: "256Mi"
+            cpu: "500m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 3000
+          initialDelaySeconds: 15
+          periodSeconds: 20
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 3000
+          initialDelaySeconds: 5
+          periodSeconds: 10

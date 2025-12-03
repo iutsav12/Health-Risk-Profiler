@@ -1,0 +1,1 @@
+{"risk_level":"medium","factors":["poor diet","low exercise"],"recommendations":["Reduce sugar and processed food intake. Increase vegetables and fruits.","Aim for at least 30 minutes of moderate activity daily, like walking."],"status":"ok","parsed_data":{"answers":{"age":42,"smoker":false,"exercise":"rarely ::","diet":"high sugar |"},"missing_fields":[],"confidence":1}}

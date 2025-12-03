@@ -1,0 +1,6 @@
+{"error":{"body":"{\\","expose":true,"status":400,"statusCode":400,"type":"entity.parse.failed"},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:23:20.278Z"}
+{"error":{"body":"{\\","expose":true,"status":400,"statusCode":400,"type":"entity.parse.failed"},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:23:27.549Z"}
+{"error":{"body":"{\\","expose":true,"status":400,"statusCode":400,"type":"entity.parse.failed"},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:29:42.486Z"}
+{"error":{"body":"{\\","expose":true,"status":400,"statusCode":400,"type":"entity.parse.failed"},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:30:00.441Z"}
+{"error":{"code":"LIMIT_UNEXPECTED_FILE","field":"File","message":"Unexpected field","name":"MulterError","storageErrors":[]},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:43:08.381Z"}
+{"error":{"code":"LIMIT_UNEXPECTED_FILE","field":"File","message":"Unexpected field","name":"MulterError","storageErrors":[]},"level":"error","message":"Unhandled error","service":"health-risk-profiler","timestamp":"2025-12-02T09:44:08.473Z"}
